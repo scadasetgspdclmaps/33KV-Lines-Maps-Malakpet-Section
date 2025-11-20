@@ -1,0 +1,1 @@
+var json_132KVCHANCHALGUDA33KVCHANCHALGUDA_AB_Switch_67 = {"type":"FeatureCollection","name":"132KVCHANCHALGUDA33KVCHANCHALGUDA_AB_Switch_67","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","Label":"AB"},"geometry":{"type":"Point","coordinates":[78.502858,17.364013]}}]}

@@ -1,0 +1,1 @@
+var json_220KVCHANDRAYANGUTTA33KVMALAKPETGUNJ_Double_Pole_Structure_8 = {"type":"FeatureCollection","name":"220KVCHANDRAYANGUTTA33KVMALAKPETGUNJ_Double_Pole_Structure_8","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[]}

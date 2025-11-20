@@ -1,0 +1,1 @@
+var json_132KVCHANCHALGUDA33KVMALAKPETBQUARTERS_Cut_Points_64 = {"type":"FeatureCollection","name":"132KVCHANCHALGUDA33KVMALAKPETBQUARTERS_Cut_Points_64","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[]}

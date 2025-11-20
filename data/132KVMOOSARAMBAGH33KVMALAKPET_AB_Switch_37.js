@@ -1,0 +1,1 @@
+var json_132KVMOOSARAMBAGH33KVMALAKPET_AB_Switch_37 = {"type":"FeatureCollection","name":"132KVMOOSARAMBAGH33KVMALAKPET_AB_Switch_37","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","Label":"AB"},"geometry":{"type":"Point","coordinates":[78.511554,17.38382]}}]}

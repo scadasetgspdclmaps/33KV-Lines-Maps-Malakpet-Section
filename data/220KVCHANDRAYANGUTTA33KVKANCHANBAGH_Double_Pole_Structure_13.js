@@ -1,0 +1,1 @@
+var json_220KVCHANDRAYANGUTTA33KVKANCHANBAGH_Double_Pole_Structure_13 = {"type":"FeatureCollection","name":"220KVCHANDRAYANGUTTA33KVKANCHANBAGH_Double_Pole_Structure_13","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","Label":"DP"},"geometry":{"type":"Point","coordinates":[78.517627,17.341724]}}]}
